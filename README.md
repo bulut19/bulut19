@@ -4,7 +4,7 @@ I'm a **Business Analytics & AI** graduate student at UT Austin's McCombs School
 
 💡 I enjoy finding practical ways to use data, whether that means building a model, creating a dashboard, or **turning an idea into a practical solution**.
 
-📂 This portfolio includes **13 projects** spanning AI agents, cloud pipelines, dashboards, regression and classification models, NLP, deep learning, and optimization.
+📂 This portfolio includes **15 projects** spanning AI agents, cloud pipelines, dashboards, regression and classification models, NLP, deep learning, and optimization.
 
 🌱 Right now, I'm building **AI agents**. My latest one works like a business analyst, from stakeholder interview to finished dashboard, and a supplier risk monitor built on a knowledge graph is next.
 
